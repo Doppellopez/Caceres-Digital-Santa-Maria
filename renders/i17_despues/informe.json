@@ -1,0 +1,67 @@
+{
+  "corregidas": {
+    "Concatedral_fachadas": {
+      "caras": 256,
+      "m2": 1428.7
+    },
+    "Concatedral_torre_fachadas": {
+      "caras": 2,
+      "m2": 0.1
+    },
+    "Concatedral_cuerpo_portada": {
+      "caras": 80,
+      "m2": 3.8
+    },
+    "Concatedral_torre_interior_provisional": {
+      "caras": 2,
+      "m2": 0.3
+    },
+    "Concatedral_ventana_W1": {
+      "caras": 48,
+      "m2": 0.3
+    },
+    "Concatedral_ventana_W2": {
+      "caras": 48,
+      "m2": 0.3
+    },
+    "Concatedral_ventana_W3": {
+      "caras": 48,
+      "m2": 0.3
+    },
+    "Concatedral_SO_muro": {
+      "caras": 1,
+      "m2": 0.1
+    },
+    "Concatedral_torre_SO_pano": {
+      "caras": 4,
+      "m2": 0.4
+    }
+  },
+  "esquirlas_sin_medir": {
+    "Concatedral_fachadas": {
+      "caras": 6,
+      "m2": 0.2
+    },
+    "Concatedral_torre_fachadas": {
+      "caras": 2,
+      "m2": 0.1
+    },
+    "Concatedral_cuerpo_portada": {
+      "caras": 2,
+      "m2": 0.0
+    },
+    "Concatedral_torre_interior_provisional": {
+      "caras": 2,
+      "m2": 0.3
+    },
+    "Concatedral_SO_muro": {
+      "caras": 1,
+      "m2": 0.1
+    },
+    "Concatedral_torre_SO_pano": {
+      "caras": 4,
+      "m2": 0.4
+    }
+  },
+  "total_m2": 1434.3
+}

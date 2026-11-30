@@ -1,0 +1,199 @@
+{
+  "total": 19,
+  "caras": {
+    "voladora": 1465,
+    "sentada": 1553
+  },
+  "gargolas": [
+    {
+      "nombre": "Concatedral_gargola_01",
+      "tipo": "sentada",
+      "donde": "remate B1",
+      "posicion": [
+        27.65,
+        17.67,
+        16.6
+      ]
+    },
+    {
+      "nombre": "Concatedral_gargola_02",
+      "tipo": "voladora",
+      "donde": "contrafuerte B1",
+      "posicion": [
+        27.31,
+        17.97,
+        14.38
+      ]
+    },
+    {
+      "nombre": "Concatedral_gargola_03",
+      "tipo": "sentada",
+      "donde": "remate B2",
+      "posicion": [
+        24.94,
+        14.52,
+        16.81
+      ]
+    },
+    {
+      "nombre": "Concatedral_gargola_04",
+      "tipo": "voladora",
+      "donde": "contrafuerte B2",
+      "posicion": [
+        24.4,
+        15.02,
+        14.84
+      ]
+    },
+    {
+      "nombre": "Concatedral_gargola_05",
+      "tipo": "sentada",
+      "donde": "remate B3",
+      "posicion": [
+        20.99,
+        9.91,
+        16.53
+      ]
+    },
+    {
+      "nombre": "Concatedral_gargola_06",
+      "tipo": "voladora",
+      "donde": "contrafuerte B3",
+      "posicion": [
+        20.48,
+        10.37,
+        14.68
+      ]
+    },
+    {
+      "nombre": "Concatedral_gargola_07",
+      "tipo": "sentada",
+      "donde": "remate B4",
+      "posicion": [
+        17.18,
+        5.48,
+        16.33
+      ]
+    },
+    {
+      "nombre": "Concatedral_gargola_08",
+      "tipo": "voladora",
+      "donde": "contrafuerte B4",
+      "posicion": [
+        16.35,
+        6.25,
+        14.48
+      ]
+    },
+    {
+      "nombre": "Concatedral_gargola_09",
+      "tipo": "sentada",
+      "donde": "remate B5",
+      "posicion": [
+        13.07,
+        0.7,
+        16.68
+      ]
+    },
+    {
+      "nombre": "Concatedral_gargola_10",
+      "tipo": "voladora",
+      "donde": "contrafuerte B5",
+      "posicion": [
+        12.37,
+        1.34,
+        14.83
+      ]
+    },
+    {
+      "nombre": "Concatedral_gargola_11",
+      "tipo": "voladora",
+      "donde": "contrafuerte de la torre, NO",
+      "posicion": [
+        8.9,
+        -2.12,
+        14.34
+      ]
+    },
+    {
+      "nombre": "Concatedral_gargola_12",
+      "tipo": "voladora",
+      "donde": "contrafuerte de la torre, SO",
+      "posicion": [
+        10.12,
+        -12.78,
+        17.45
+      ]
+    },
+    {
+      "nombre": "Concatedral_gargola_13",
+      "tipo": "voladora",
+      "donde": "contrafuerte de la portada SO",
+      "posicion": [
+        17.32,
+        -19.55,
+        17.77
+      ]
+    },
+    {
+      "nombre": "Concatedral_gargola_14",
+      "tipo": "voladora",
+      "donde": "esquina de la torre",
+      "posicion": [
+        10.26,
+        -1.96,
+        27.4
+      ]
+    },
+    {
+      "nombre": "Concatedral_gargola_15",
+      "tipo": "voladora",
+      "donde": "esquina de la torre",
+      "posicion": [
+        5.56,
+        -7.15,
+        27.4
+      ]
+    },
+    {
+      "nombre": "Concatedral_gargola_16",
+      "tipo": "voladora",
+      "donde": "esquina de la torre",
+      "posicion": [
+        11.23,
+        -13.23,
+        27.4
+      ]
+    },
+    {
+      "nombre": "Concatedral_gargola_17",
+      "tipo": "voladora",
+      "donde": "esquina de la torre",
+      "posicion": [
+        16.22,
+        -7.82,
+        27.4
+      ]
+    },
+    {
+      "nombre": "Concatedral_gargola_18",
+      "tipo": "voladora",
+      "donde": "torre, centro de la cara NO",
+      "posicion": [
+        7.8,
+        -4.78,
+        27.4
+      ]
+    },
+    {
+      "nombre": "Concatedral_gargola_19",
+      "tipo": "voladora",
+      "donde": "torre, centro de la cara SO",
+      "posicion": [
+        8.29,
+        -10.15,
+        27.4
+      ]
+    }
+  ]
+}

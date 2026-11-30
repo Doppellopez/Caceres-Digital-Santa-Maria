@@ -86,3 +86,20 @@ Medidas sobre las fotos propias 184905, 184908 y 184911. Texturas recortadas de 
 Declaración de Jorge, 2026-11-26: «tengo licencia de uso de los datos cartográficos».
 
 No constan todavía el concedente, el nombre o tipo de licencia, el texto de atribución ni si permite redistribuir los archivos originales, publicados en el repositorio. No se ha visto el documento. No cambia lo anotado para las fotografías ni para los datos del CNIG/IGN.
+
+## Cubierta de la concatedral (intervención 13)
+
+LiDAR PNOA 2018, cuadro 726-4374 (CNIG/IGN), el mismo archivo ya registrado para el casco antiguo (`../../Research/Source/CNIG/PNOA_2018_EXT_N_726-4374_ORT-CLA-IRC.laz`, solo lectura). Se usan las cotas de los primeros retornos para leer cumbreras, aleros y arbotantes. Licencia registrada allí: CC BY 4.0, pendiente de confirmar en la ficha del producto; citar origen y propiedad (CNIG/IGN). El color y el material de la cubierta no salen de estos datos.
+
+## Concatedral, extremo noreste (2026-11-30)
+
+Wikimedia Commons, descarga aprobada por Jorge, en `referencias/fotos_abside/` (SHA-1 igual al publicado por Commons).
+
+| Archivo | Autor | Licencia | Fecha de la foto | Píxeles / tamaño | Qué muestra |
+|---|---|---|---|---|---|
+| [Ábside de Santa María, Cáceres.JPG](https://commons.wikimedia.org/wiki/File:%C3%81bside_de_Santa_Mar%C3%ADa,_C%C3%A1ceres.JPG) | Jesusccastillo | [CC BY-SA 3.0 ES](https://creativecommons.org/licenses/by-sa/3.0/es/) | 2011-12-05 | 4288×2848, 6,16 MB | Crujía de la ventana W4, contrafuertes y gárgolas |
+| [Caceres - Catedral, exteriores 07.jpg](https://commons.wikimedia.org/wiki/File:Caceres_-_Catedral,_exteriores_07.jpg) | Zarateman | [CC BY-SA 3.0 ES](https://creativecommons.org/licenses/by-sa/3.0/es/) | 2011-09-15 | 1173×1588, 0,18 MB | La misma crujía desde la calle |
+
+Uso: comprobar a la vista dónde hay gárgolas (intervención 14). No se ha recortado ninguna textura de ellas. Las posiciones de las gárgolas se comprobaron también en *Santa María, Cáceres*, *Concatedral 02*, *J29 199* (tablas de arriba) y en las fotos propias 184811, 184905 y 184911. Las formas se generan por código (`herramientas/i14_gargolas.py`).
+
+Ventana W4 (intervención 16): la disposición de la tracería (dos lancetas, columnilla y rosetón de cinco lóbulos) y sus proporciones aproximadas se tomaron a la vista de *Ábside de Santa María, Cáceres* (Jesusccastillo) y *Caceres - Catedral, exteriores 07* (Zarateman), ambas CC BY-SA 3.0 ES. No se ha recortado textura.

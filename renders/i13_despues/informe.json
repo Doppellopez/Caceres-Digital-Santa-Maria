@@ -1,0 +1,22 @@
+{
+  "planta_m2": 935.1,
+  "cubierta_en_planta_m2": 935.1,
+  "ocultas": [
+    "Concatedral_nave",
+    "Concatedral_ala_norte",
+    "Concatedral_ala_sur",
+    "Concatedral_abside",
+    "Concatedral_cubierta_cierre_provisional"
+  ],
+  "perimetro_sin_muro_debajo": 70,
+  "objetos": {
+    "Concatedral_cubierta_i13_nave": 43,
+    "Concatedral_cubierta_i13_presbiterio": 9,
+    "Concatedral_cubierta_i13_cabecera": 22,
+    "Concatedral_cubierta_i13_lateral_SE": 54,
+    "Concatedral_cubierta_i13_lateral_NO": 53,
+    "Concatedral_i13_muros_altos": 507,
+    "Concatedral_i13_arbotantes": 216,
+    "Concatedral_i13_tapa_cabecera": 21
+  }
+}

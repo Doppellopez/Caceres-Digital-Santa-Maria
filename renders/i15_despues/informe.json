@@ -1,0 +1,23 @@
+{
+  "caras_recortadas": {
+    "Concatedral_cubierta_i13_lateral_NO": 15,
+    "Concatedral_cubierta_i13_lateral_SE": 38,
+    "Concatedral_cubierta_i13_nave": 0,
+    "Concatedral_cubierta_i13_cabecera": 0,
+    "Concatedral_i13_muros_altos": 44
+  },
+  "cotas_de_albardilla": {
+    "B2": 15.28,
+    "torre_NO": 15.42,
+    "SE1": 15.68,
+    "SE2": 15.67,
+    "SE3": 15.58
+  },
+  "contrafuertes_v03_tapados": {
+    "Concatedral_contrafuerte_5": 1,
+    "Concatedral_contrafuerte_6": 1,
+    "Concatedral_contrafuerte_7": 1,
+    "Concatedral_contrafuerte_8": 1,
+    "Concatedral_contrafuerte_9": 1
+  }
+}

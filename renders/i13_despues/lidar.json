@@ -1,0 +1,16 @@
+{
+  "antes": {
+    "puntos": 8477,
+    "mediana_abs_m": 1.33,
+    "p90_abs_m": 3.11,
+    "sesgo_m": -1.29,
+    "a_menos_de_0_5_m": 0.184
+  },
+  "despues": {
+    "puntos": 8521,
+    "mediana_abs_m": 0.12,
+    "p90_abs_m": 0.7,
+    "sesgo_m": -0.0,
+    "a_menos_de_0_5_m": 0.88
+  }
+}

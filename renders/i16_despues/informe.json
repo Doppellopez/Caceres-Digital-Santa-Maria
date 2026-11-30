@@ -1,0 +1,18 @@
+{
+  "hueco_del_muro": "sin cambios",
+  "semiancho_traceria_m": 0.59,
+  "lancetas": {
+    "separacion_m": 0.55,
+    "semiancho_m": 0.14,
+    "clave_z": 8.8
+  },
+  "roseton": {
+    "centro_z": 9.41,
+    "lobulos": 5
+  },
+  "triangulos": {
+    "Concatedral_ventana_W4": 516,
+    "Concatedral_ventana_W4_traceria": 1159,
+    "Concatedral_ventana_W4_vidrio": 160
+  }
+}
