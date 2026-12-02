@@ -1,0 +1,58 @@
+{
+  "blender": "5.2.2 LTS",
+  "intervencion": 30,
+  "resolucion": [
+    2400,
+    1800
+  ],
+  "vistas": {
+    "NO": {
+      "posicion": [
+        3.25,
+        22.3,
+        2.68
+      ],
+      "suelo_z": 0.88,
+      "distancia_m": 20.0,
+      "altura_m": 1.8,
+      "focal_mm": 17.7,
+      "desplazamiento_y": 0.2865
+    },
+    "SO": {
+      "posicion": [
+        -0.82,
+        -30.31,
+        4.75
+      ],
+      "suelo_z": 2.95,
+      "distancia_m": 20.0,
+      "altura_m": 1.8,
+      "focal_mm": 17.9,
+      "desplazamiento_y": 0.2826
+    },
+    "SE": {
+      "posicion": [
+        52.17,
+        -25.39,
+        0.82
+      ],
+      "suelo_z": -0.98,
+      "distancia_m": 20.0,
+      "altura_m": 1.8,
+      "focal_mm": 18.3,
+      "desplazamiento_y": 0.1699
+    },
+    "NE": {
+      "posicion": [
+        56.18,
+        28.16,
+        2.5
+      ],
+      "suelo_z": 0.7,
+      "distancia_m": 20.0,
+      "altura_m": 1.8,
+      "focal_mm": 27.0,
+      "desplazamiento_y": 0.2491
+    }
+  }
+}

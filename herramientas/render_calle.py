@@ -11,6 +11,10 @@ Uso (desde la raiz del proyecto):
     ... -- --prueba         renders pequenos y rapidos en renders/calle/prueba
     ... -- --solo N,SO      renderiza solo esas vistas
     ... -- --salida calle_i7   guarda en renders/calle_i7 en vez de renders/calle
+    ... -- --caras          una vista por fachada (NO, SO, SE, NE), lo mas de frente
+                            posible, en vez de los ocho octantes
+    ... -- --sin-vecinos    oculta los edificios vecinos (Edificio_*)
+    ... -- --radio-max 40   distancia maxima de la camara al centro (70 m)
 """
 import json
 import math
@@ -34,6 +38,10 @@ FOCAL_MIN, FOCAL_MAX = 14.0, 35.0
 ANCHO, ALTO = (480, 360) if PRUEBA else (2000, 1500)
 MUESTRAS = 8 if PRUEBA else 64
 MARGEN = 1.07
+CARAS = "--caras" in ARGS
+# acimut de la normal de cada fachada (las de render_fachadas.py)
+FACHADAS = {"NO": 314.3, "SO": 224.3, "SE": 134.3, "NE": 44.3}
+RADIO_MAX = float(ARGS[ARGS.index("--radio-max") + 1]) if "--radio-max" in ARGS else 70.0
 SEPARACION = 12.0  # m minimos entre dos camaras
 # acimut en grados desde el norte, hacia el este
 OCTANTES = {"N": 0, "NE": 45, "E": 90, "SE": 135, "S": 180, "SO": 225, "O": 270, "NO": 315}
@@ -41,6 +49,8 @@ OCTANTES = {"N": 0, "NE": 45, "E": 90, "SE": 135, "S": 180, "SO": 225, "O": 270,
 bpy.ops.wm.open_mainfile(filepath=str(BLEND))
 escena = bpy.context.scene
 for o in escena.objects:
+    if "--sin-vecinos" in ARGS and o.name.startswith("Edificio"):
+        o.hide_render = True
     if o.hide_render:
         o.hide_viewport = True  # que los rayos vean lo mismo que el render
 dg = bpy.context.evaluated_depsgraph_get()
@@ -60,7 +70,7 @@ for o in iglesia:
     for p in o.data.polygons:
         n = (normal_m @ p.normal).normalized()
         if abs(n.z) < 0.5:
-            caras.append((m @ p.center, p.area * m.median_scale ** 2))
+            caras.append(((m @ p.center, n), p.area * m.median_scale ** 2))
 total_area = sum(a for _, a in caras)
 muestra, acumulado, paso = [], 0.0, total_area / 500.0
 for c, a in caras:
@@ -100,15 +110,17 @@ def cielo(ojo):
     return libres / total
 
 
-def visibles(ojo):
+def visibles(ojo, normal=None):
+    """Fraccion de la muestra a la vista; con normal, solo la de esa fachada."""
+    puntos = [p for p, m in muestra if normal is None or m.dot(normal) > 0.8]
     n = 0
-    for p in muestra:
+    for p in puntos:
         d = p - ojo
         largo = d.length
         punto, objeto = rayo(ojo, d / largo, largo + 0.5)
         if objeto is not None and objeto.name.startswith("Concatedral") and (punto - p).length < 0.4:
             n += 1
-    return n / len(muestra)
+    return n / len(puntos)
 
 
 def encuadre(ojo):
@@ -146,25 +158,28 @@ def encuadre(ojo):
 
 sol = bpy.data.objects.get("Sol_base")
 vistas, elegidas = {}, []
-for nombre, acimut in OCTANTES.items():
+for nombre, acimut in (FACHADAS if CARAS else OCTANTES).items():
     if SOLO and nombre not in SOLO:
         continue
     candidatas = []
-    for desvio in range(-20, 21, 5):
+    a0 = math.radians(acimut)
+    normal = Vector((math.sin(a0), math.cos(a0), 0)) if CARAS else None
+    for desvio in range(-40, 41, 5) if CARAS else range(-20, 21, 5):
         a = math.radians(acimut + desvio)
         r = 10.0
-        while r <= 70.0:
+        while r <= RADIO_MAX:
             ojo = posicion_valida(centro.x + r * math.sin(a), centro.y + r * math.cos(a))
             r += 1.5
-            if ojo is None or any((ojo - otra).length < SEPARACION for otra in elegidas):
+            if ojo is None or (not CARAS and any((ojo - otra).length < SEPARACION for otra in elegidas)):
                 continue
             e = encuadre(ojo)
             if e is None:
                 continue
-            ve = visibles(ojo)
+            ve = visibles(ojo, normal)
+            frente = math.cos(math.radians(desvio)) ** 2 if CARAS else 1.0
             # Se penaliza que la iglesia no quepa ni con la focal mas corta.
             cabe = min(1.0, e[3] / FOCAL_MIN)
-            candidatas.append((ve * cabe ** 6 * cielo(ojo) ** 2, ve, ojo, e))
+            candidatas.append((ve * frente * cabe ** 6 * cielo(ojo) ** 2, ve, ojo, e))
     if not candidatas:
         vistas[nombre] = {"sin_posicion": True}
         print("SIN_POSICION", nombre)
@@ -179,6 +194,8 @@ for nombre, acimut in OCTANTES.items():
         "cabe_entera": focal_justa >= FOCAL_MIN,
     }
     vistas[nombre]["cielo_libre"] = round(cielo(ojo), 3)
+    vistas[nombre]["sin_vecinos"] = "--sin-vecinos" in ARGS
+    vistas[nombre]["radio_max_m"] = RADIO_MAX
     elegidas.append(ojo)
     print("VISTA", nombre, vistas[nombre])
     # Sol a espaldas de la camara (35 grados a un lado, 45 de altura) para que

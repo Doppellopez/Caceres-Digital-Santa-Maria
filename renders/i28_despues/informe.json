@@ -1,0 +1,8 @@
+{
+  "vertices_devueltos": 10,
+  "puntos_del_contorno": 16,
+  "triangulos": 14,
+  "separacion_punta_m": 0.039,
+  "pixeles_al_interior_antes": 171,
+  "pixeles_al_interior_despues": 0
+}

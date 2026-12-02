@@ -1,0 +1,73 @@
+{
+  "blender": "5.2.2 LTS",
+  "origen": "blender/santa_maria.blend",
+  "altura_ojos_m": 1.65,
+  "resolucion": [
+    2000,
+    1500
+  ],
+  "muestras": 64,
+  "sensor_mm": 36.0,
+  "vistas": {
+    "NO": {
+      "posicion": [
+        0.589,
+        18.604,
+        2.595
+      ],
+      "rumbo_grados": 128.1,
+      "focal_mm": 15.6,
+      "desplazamiento_y": 0.2609,
+      "iglesia_a_la_vista": 0.531,
+      "cabe_entera": true,
+      "cielo_libre": 0.875,
+      "sin_vecinos": false,
+      "radio_max_m": 70.0
+    },
+    "SO": {
+      "posicion": [
+        12.982,
+        -30.234,
+        4.408
+      ],
+      "rumbo_grados": 19.4,
+      "focal_mm": 14.0,
+      "desplazamiento_y": 0.2723,
+      "iglesia_a_la_vista": 0.52,
+      "cabe_entera": false,
+      "cielo_libre": 0.875,
+      "sin_vecinos": false,
+      "radio_max_m": 70.0
+    },
+    "NE": {
+      "posicion": [
+        51.458,
+        54.982,
+        1.493
+      ],
+      "rumbo_grados": 200.7,
+      "focal_mm": 35.0,
+      "desplazamiento_y": 0.1158,
+      "iglesia_a_la_vista": 0.378,
+      "cabe_entera": true,
+      "cielo_libre": 1.0,
+      "sin_vecinos": true,
+      "radio_max_m": 70.0
+    },
+    "SE": {
+      "posicion": [
+        51.146,
+        -26.774,
+        0.8
+      ],
+      "rumbo_grados": 312.2,
+      "focal_mm": 20.2,
+      "desplazamiento_y": 0.1666,
+      "iglesia_a_la_vista": 0.458,
+      "cabe_entera": true,
+      "cielo_libre": 1.0,
+      "sin_vecinos": true,
+      "radio_max_m": 36.0
+    }
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "NE": {
+    "foto": "referencias/fotos_noreste/Concatedral de Santa María de Cáceres.jpg",
+    "camara": [
+      57.57,
+      87.947,
+      22.676
+    ],
+    "focal_35mm": 41.25,
+    "parametros": [
+      57.5700782884331,
+      87.94686785619075,
+      22.67571183186638,
+      4.326920922129151,
+      -0.045227473442931355,
+      0.0065542444582921775,
+      7.983890600246563,
+      1277.610714393632,
+      957.3269792458433,
+      31.04540937091515
+    ],
+    "plato_pinaculo_z": 31.05,
+    "error_px": {
+      "pinaculo E": 1.5,
+      "pinaculo S": 15.4,
+      "pinaculo N": 12.6,
+      "pinaculo O": 7.3,
+      "cornisa alta E": 1.4,
+      "cornisa alta N": 17.3,
+      "cornisa alta O": 17.9,
+      "cornisa media E": 12.1,
+      "cornisa media N": 17.0,
+      "cornisa media O": 13.2,
+      "remate B1": 17.2,
+      "remate B5": 12.0
+    }
+  },
+  "SE": {
+    "foto": "referencias/fotos_sureste/Iglesia de Santa María de Cáceres.jpg",
+    "camara": [
+      -2.121,
+      -81.32,
+      32.497
+    ],
+    "focal_35mm": 57.09,
+    "parametros": [
+      -2.1209871749333615,
+      -81.31950370663448,
+      32.49692414292447,
+      -5.05311910657956,
+      -0.23467612047866412,
+      0.004605512134679381,
+      7.145651675554201,
+      380.11463700600694,
+      341.0561185779421,
+      31.122620693306168
+    ],
+    "plato_pinaculo_z": 31.12,
+    "error_px": {
+      "pinaculo O": 3.8,
+      "pinaculo N": 2.6,
+      "pinaculo S": 3.2,
+      "pinaculo E": 2.1,
+      "cornisa alta O": 9.4,
+      "cornisa alta S": 3.3,
+      "cornisa alta E": 7.9,
+      "cornisa media O": 3.3,
+      "cornisa media S": 3.6,
+      "cornisa media E": 7.9,
+      "cornisa baja O": 4.2,
+      "cornisa baja S": 6.7,
+      "roseton": 12.3
+    }
+  }
+}

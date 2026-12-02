@@ -1,0 +1,18 @@
+{
+  "centro_xy": [
+    41.66,
+    13.22
+  ],
+  "normal": [
+    0.734,
+    0.679
+  ],
+  "ancho_pano_m": 3.96,
+  "ancho_hueco_m": 2.37,
+  "z": [
+    6.086,
+    10.91
+  ],
+  "rayos": 1419,
+  "ven_otra_cosa": {}
+}

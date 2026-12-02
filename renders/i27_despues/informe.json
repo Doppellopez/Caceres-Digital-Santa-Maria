@@ -1,0 +1,160 @@
+{
+  "panos": [
+    {
+      "largo_m": 0.73,
+      "vuelo_m": [
+        0.0,
+        0.0
+      ],
+      "movido": false
+    },
+    {
+      "largo_m": 0.36,
+      "vuelo_m": [
+        0.0,
+        0.0
+      ],
+      "movido": false
+    },
+    {
+      "largo_m": 1.57,
+      "vuelo_m": [
+        0.0,
+        0.0
+      ],
+      "movido": false
+    },
+    {
+      "largo_m": 1.57,
+      "vuelo_m": [
+        0.0,
+        0.0
+      ],
+      "movido": false
+    },
+    {
+      "largo_m": 1.03,
+      "vuelo_m": [
+        0.0,
+        0.0
+      ],
+      "movido": false
+    },
+    {
+      "largo_m": 1.67,
+      "vuelo_m": [
+        0.0,
+        0.0
+      ],
+      "movido": false
+    },
+    {
+      "largo_m": 4.85,
+      "vuelo_m": [
+        0.0,
+        0.0
+      ],
+      "movido": false
+    },
+    {
+      "largo_m": 5.11,
+      "vuelo_m": [
+        0.0,
+        0.31
+      ],
+      "movido": true
+    },
+    {
+      "largo_m": 4.08,
+      "vuelo_m": [
+        0.52,
+        0.0
+      ],
+      "movido": true
+    },
+    {
+      "largo_m": 1.43,
+      "vuelo_m": [
+        0.0,
+        0.0
+      ],
+      "movido": false
+    },
+    {
+      "largo_m": 0.72,
+      "vuelo_m": [
+        0.0,
+        0.0
+      ],
+      "movido": false
+    },
+    {
+      "largo_m": 1.08,
+      "vuelo_m": [
+        0.0,
+        0.0
+      ],
+      "movido": false
+    },
+    {
+      "largo_m": 3.51,
+      "vuelo_m": [
+        0.36,
+        0.0
+      ],
+      "movido": true
+    },
+    {
+      "largo_m": 2.17,
+      "vuelo_m": [
+        0.0,
+        0.0
+      ],
+      "movido": false
+    },
+    {
+      "largo_m": 0.72,
+      "vuelo_m": [
+        0.0,
+        0.0
+      ],
+      "movido": false
+    },
+    {
+      "largo_m": 0.37,
+      "vuelo_m": [
+        0.0,
+        0.0
+      ],
+      "movido": false
+    },
+    {
+      "largo_m": 2.21,
+      "vuelo_m": [
+        0.0,
+        0.0
+      ],
+      "movido": false
+    },
+    {
+      "largo_m": 1.28,
+      "vuelo_m": [
+        0.0,
+        0.0
+      ],
+      "movido": false
+    },
+    {
+      "largo_m": 1.17,
+      "vuelo_m": [
+        0.0,
+        0.0
+      ],
+      "movido": false
+    }
+  ],
+  "vertices_movidos": 36,
+  "desplazamiento_maximo_m": 0.52,
+  "vuelo_que_queda_m": 0.42,
+  "caras_sofito": 8
+}

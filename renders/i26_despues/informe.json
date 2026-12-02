@@ -1,0 +1,7 @@
+{
+  "vertices_nivelados": 103,
+  "aristas": 104,
+  "caras_sofito": 38,
+  "vuelo_maximo_m": 0.48,
+  "muestras_sin_muro": 255
+}
